@@ -1,0 +1,29 @@
+# Kompilierte Dateien
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# Backup-Dateien und Snapshots
+*.tar
+*.tar.gz
+*.tgz
+*.snar
+*.backup
+
+# Build-Ordner
+build/
+bin/
+obj/
+
+# IDE
+.vscode/
+.idea/
+
+# Konfiguration und Zugangsdaten
+.env
+*.pem
+*.key
+credentials
+config/secrets*
